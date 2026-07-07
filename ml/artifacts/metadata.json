@@ -1,0 +1,46 @@
+{
+  "best_model": "GradientBoostingRegressor",
+  "metrics": {
+    "LinearRegression": {
+      "r2": 0.8069,
+      "mae": 4177.05,
+      "rmse": 5956.34
+    },
+    "RandomForestRegressor": {
+      "r2": 0.8834,
+      "mae": 2550.82,
+      "rmse": 4629.52
+    },
+    "GradientBoostingRegressor": {
+      "r2": 0.9008,
+      "mae": 2533.11,
+      "rmse": 4270.18
+    }
+  },
+  "feature_importance": [
+    {
+      "feature": "smoker",
+      "importance": 1.3552
+    },
+    {
+      "feature": "bmi",
+      "importance": 0.237
+    },
+    {
+      "feature": "age",
+      "importance": 0.1632
+    },
+    {
+      "feature": "children",
+      "importance": 0.0141
+    },
+    {
+      "feature": "region",
+      "importance": 0.0028
+    },
+    {
+      "feature": "sex",
+      "importance": 0.0011
+    }
+  ]
+}
